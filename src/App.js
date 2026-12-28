@@ -58,7 +58,7 @@ function App() {
   return (
     <main className="card">
       <h1>Sudoku Validator</h1>
-      <p className="subtitle">Enter numbers 1–9 and validate the board.</p>
+      <p className="subtitle">Enter numbers 1-9 and validate the board.</p>
       <div className="board" role="group" aria-label="Sudoku board">
         {board.map((cells, row) =>
           cells.map((value, col) => {
