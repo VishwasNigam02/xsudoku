@@ -2,6 +2,8 @@
 
 A small React app that checks a Sudoku board for repeated numbers.
 
+**Live demo:** https://xsudoku-beta.vercel.app
+
 ## Features
 
 - Type numbers from 1 to 9 into a 9 x 9 board. Anything else is ignored.
